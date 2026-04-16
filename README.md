@@ -58,7 +58,7 @@ product-app/
 
 ```bash 
 # Clone the repo
-git clone https://github.com/your-username/product-app.git
+git clone https://github.com/aniljiA1/anilnxtwaveproject7task2.git
 
 # Navigate to project
 cd product-app
